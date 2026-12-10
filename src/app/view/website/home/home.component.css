@@ -705,7 +705,8 @@ span {
 .aside,
 .left,
 .right,
-.index {
+.index,
+.emoji-container {
   opacity: 1;
   transition: opacity 350ms ease;
 }
