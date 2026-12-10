@@ -227,7 +227,7 @@
           </youtube-player>
         </div>
 
-        <div class="emoji-container">
+        <div class="emoji-container" [class.controls-hidden]="!sideControlsVisible">
             <div class="emojibutton" (click)="addEmoji('♥')">
               <span style="color: var(--clr-secondary);">♥</span>
             </div>

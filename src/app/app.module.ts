@@ -37,7 +37,7 @@ import { VisualizerStudioComponent } from './view/adm/visualizer-studio/visualiz
 
 registerLocaleData(localePt, 'pt-BR');
 
-const client = createClient(environment.apikey);
+const client = createClient(environment.pexelsapikey);
 
 
 @NgModule({

@@ -57,7 +57,6 @@ body {
     width: 100%;
 
     .visualizer {
-      /* The canvas must cover the viewport regardless of main's height. */
       position: fixed;
       inset: 0;
       width: 100vw;
@@ -715,7 +714,8 @@ span {
 .aside.controls-hidden,
 .left.controls-hidden,
 .right.controls-hidden,
-.index.controls-hidden {
+.index.controls-hidden,
+.emoji-container.controls-hidden {
   opacity: 0;
   pointer-events: none;
 }

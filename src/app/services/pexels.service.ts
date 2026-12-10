@@ -5,7 +5,7 @@ import { environment } from 'src/environments/environment';
   providedIn: 'root',
 })
 export class PexelsService {
-  private API_KEY = environment.apikey;
+  private API_KEY = environment.pexelsapikey;
 
   constructor() {}
 
